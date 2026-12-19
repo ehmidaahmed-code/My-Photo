@@ -2284,6 +2284,7 @@ async function renderEvent(app, id) {
         });
         if (dbErr) return { ok: false, error: 'DB: ' + dbErr.message };
         return { ok: true };
+      },
       }
 
       let detail = `HTTP ${res.status}`;
